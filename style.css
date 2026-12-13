@@ -1,0 +1,20 @@
+*{
+    box-sizing: border-box;
+}
+main{
+    margin: auto;
+    width: 100%;
+}
+body{
+    background-color: #20293A;
+}
+.card{
+    background-color: #4A5567;
+    background-image: url("random-quote-master/random-quote-master/resources/bg-image-random-quote.png");
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
