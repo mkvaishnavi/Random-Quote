@@ -1,20 +1,45 @@
 *{
     box-sizing: border-box;
 }
-main{
-    margin: auto;
-    width: 100%;
-}
 body{
     background-color: #20293A;
+    min-height: 100vh;
 }
-.card{
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
     background-color: #4A5567;
     background-image: url("random-quote-master/random-quote-master/resources/bg-image-random-quote.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
 
+    width: 500px;
+    max-width: 100%;
+    min-height: 210px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tag{
+    border: 3px solid #AEB0FF;
+    padding: 5px 10px;
+    border-radius: 50px;
+    color: #AEB0FF;
+}
+#buttons{
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    width: 100%;
+}
+.btn{
+    background-color: #4A5567;
 }
