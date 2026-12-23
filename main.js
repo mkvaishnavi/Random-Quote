@@ -1,0 +1,25 @@
+const author = document.getElementById("author");
+const quote = document.getElementById("quote");
+const button = document.getElementById("randomBtn")
+
+let quotes = []
+fetch("https://type.fit/api/quotes")
+    .then(response => response.json())
+    .then(data => {
+        console.log(data);
+        quotes=data
+    })
+    .catch(error => {
+        console.log(error);
+    });
+
+function displayRandomQuote(){
+    const randomNumber = Math.floor(Math.random()*quotes.length);
+    const randomQuote = quotes[randomNumber];
+    quote.textContent = randomQuote.text;
+    author.textContent = randomQuote.author;
+};
+
+button.addEventListener("click",function(){
+    displayRandomQuote();
+});
