@@ -7,7 +7,7 @@ fetch("https://dummyjson.com/quotes")
     .then(response => response.json())
     .then(data => {
         console.log(data);
-        quotes=data
+        quotes=data.quotes
     })
     .catch(error => {
         console.log(error);
