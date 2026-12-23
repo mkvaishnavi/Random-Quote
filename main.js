@@ -23,7 +23,6 @@ function displayRandomQuote(){
     const randomQuote = quotes[randomNumber];
     quote.textContent = randomQuote.quote;
     author.textContent = randomQuote.author;
-    console.log("Quotes length:", quotes.length);
     console.log("Quotes array:", quotes);
 }
 
